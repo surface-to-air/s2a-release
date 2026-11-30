@@ -1,7 +1,7 @@
 {
-  "release_id": "2026-11-21.1",
+  "release_id": "2026-11-30.1",
   "version": "0.2.36",
   "manifest_sha256": "2d7753886eee3ba08a10594cd66a39ab3685752dc2d116a65630fd2ac6019384",
-  "built_from_commit": "492ee3fbf6895f63c124dbd3f770708d6a5648bf",
-  "released_at": "2026-11-22T02:05:26Z"
+  "built_from_commit": "42b0e0bef1a5c3632aa1cf86d26f7e2572cac0dc",
+  "released_at": "2026-11-30T20:17:39Z"
 }
