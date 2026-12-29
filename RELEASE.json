@@ -1,7 +1,7 @@
 {
-  "release_id": "2026-12-29.1",
-  "version": "0.2.41",
-  "manifest_sha256": "9257cc1fef24a203118cacf5670747f89d2af7afc418b5e182a7c439c1869b83",
-  "built_from_commit": "91b7896006346a299aece2fc823711d45afbbb2c",
-  "released_at": "2026-12-29T08:40:37Z"
+  "release_id": "2026-12-29.2",
+  "version": "0.2.42",
+  "manifest_sha256": "ac62e6b4a2724b9004713bae598f8212fcd1798ec770af4dbb921c812b07d8da",
+  "built_from_commit": "d278c149714587881d405524c92925f6573cf1a9",
+  "released_at": "2026-12-29T14:07:34Z"
 }
