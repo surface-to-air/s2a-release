@@ -1,7 +1,7 @@
 {
-  "release_id": "2027-01-01.1",
-  "version": "0.2.50",
-  "manifest_sha256": "64d2c1e3f7aaa1a76527e82d71a5892b68efc12dd89341aa80e33af90cac2233",
-  "built_from_commit": "c86dc0304419642ca29ab60e79c82bbe0f16b3d2",
-  "released_at": "2027-01-01T07:43:23Z"
+  "release_id": "2027-01-01.2",
+  "version": "0.2.51",
+  "manifest_sha256": "56fbdfacbc7440899897ef9c91b0d90c33ac2d4d4ebc9d959a15ef8706f58246",
+  "built_from_commit": "ae2ed69f6d612d9abf51995c18c1287fdf080525",
+  "released_at": "2027-01-01T15:27:03Z"
 }
